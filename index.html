@@ -1,0 +1,1740 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ═══════════════════════════════════════════
+     SEO PRIMÁRIO — Google Ads Landing Page
+     Target: terapia de casal online | brasileiros no exterior
+     ═══════════════════════════════════════════ -->
+<title>Terapia de Casal Online | Regina Célia — Especialista em Relacionamentos</title>
+<meta name="description" content="Terapia de casal online com Regina Célia. Atende brasileiros no Brasil e no exterior. Reconecte seu relacionamento, supere crises e reconstrua o amor. Agende sua conversa gratuita.">
+<meta name="keywords" content="terapia de casal online, terapeuta de casais, terapia para relacionamentos, terapeuta brasileira exterior, terapia casal crise, reconstrução relacionamento">
+<meta property="og:title" content="Terapia de Casal Online | Regina Célia">
+<meta property="og:description" content="Especialista em relacionamentos para casais brasileiros — no Brasil e no exterior. Atendimento online. Agende uma conversa gratuita.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://reginacelia.com.br/">
+
+<!-- Schema.org Local Business + Person -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Regina Célia",
+  "jobTitle": "Terapeuta Especialista em Relacionamentos e Terapia de Casal",
+  "description": "Terapeuta especialista em relacionamentos, terapia de casal e sexualidade. Atende brasileiros online no Brasil e no exterior.",
+  "url": "https://reginacelia.com.br",
+  "sameAs": ["https://www.instagram.com/reginacelia_terapeuta"],
+  "knowsLanguage": "pt-BR",
+  "serviceArea": {"@type": "AdministrativeArea", "name": "Brasil e Exterior — Online"},
+  "hasOfferCatalog": {
+    "@type": "OfferCatalog",
+    "name": "Terapia de Casal e Individual Online",
+    "itemListElement": [
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Terapia de Casal Online"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Terapia Individual Online"}},
+      {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Aconselhamento de Relacionamento"}}
+    ]
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Nunito:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  /* ═══════════════════════════════
+     DESIGN SYSTEM — Acolhimento
+     ═══════════════════════════════ */
+  :root {
+    --rose:      #C4967A;
+    --rose-lt:   #F0E0D5;
+    --rose-dk:   #9B6E52;
+    --sage:      #8A9E8A;
+    --sage-lt:   #E4EDE4;
+    --sage-dk:   #5C7A5C;
+    --cream:     #FAF6F1;
+    --beige:     #EDE5D8;
+    --beige-dk:  #D4C7B4;
+    --brown:     #6B4F3A;
+    --brown-lt:  #8B6E55;
+    --text:      #3D2B1F;
+    --text-md:   #6B5344;
+    --text-lt:   #9E8070;
+    --white:     #FEFCF9;
+    --serif:     'Cormorant Garamond', Georgia, serif;
+    --sans:      'Nunito', system-ui, sans-serif;
+    --radius:    16px;
+    --radius-sm: 10px;
+    --shadow:    0 4px 32px rgba(107,79,58,0.10);
+    --shadow-sm: 0 2px 12px rgba(107,79,58,0.08);
+  }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--cream);
+    color: var(--text);
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+  /* ── Tipografia ── */
+  h1, h2, h3, h4 {
+    font-family: var(--serif);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--text);
+  }
+  h1 { font-size: clamp(2.4rem, 5vw, 3.6rem); }
+  h2 { font-size: clamp(1.8rem, 3.5vw, 2.8rem); }
+  h3 { font-size: clamp(1.3rem, 2.5vw, 1.8rem); }
+  h4 { font-size: 1.2rem; }
+
+  p { color: var(--text-md); line-height: 1.8; }
+  a { color: inherit; text-decoration: none; }
+
+  .serif { font-family: var(--serif); }
+  .italic { font-style: italic; }
+  .rose { color: var(--rose); }
+  .sage { color: var(--sage-dk); }
+  .center { text-align: center; }
+  .muted { color: var(--text-lt); font-size: 0.9rem; }
+
+  /* ── Layout ── */
+  .container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+  .container-sm { max-width: 780px; margin: 0 auto; padding: 0 24px; }
+  section { padding: 96px 0; }
+  .section-label {
+    display: inline-block;
+    font-family: var(--sans);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--rose);
+    margin-bottom: 16px;
+  }
+
+  /* ── Botões ── */
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--sans);
+    font-weight: 600;
+    font-size: 1rem;
+    border-radius: 999px;
+    padding: 15px 36px;
+    cursor: pointer;
+    transition: transform 0.18s, box-shadow 0.18s, background 0.18s;
+    border: none;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .btn:hover { transform: translateY(-2px); }
+  .btn:active { transform: translateY(0); }
+
+  .btn-primary {
+    background: var(--rose);
+    color: var(--white);
+    box-shadow: 0 6px 24px rgba(196,150,122,0.40);
+  }
+  .btn-primary:hover {
+    background: var(--rose-dk);
+    box-shadow: 0 8px 32px rgba(196,150,122,0.55);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--rose);
+    border: 1.5px solid var(--rose);
+  }
+  .btn-outline:hover { background: var(--rose-lt); }
+
+  .btn-sage {
+    background: var(--sage-dk);
+    color: var(--white);
+    box-shadow: 0 6px 24px rgba(138,158,138,0.35);
+  }
+  .btn-sage:hover { background: #4a6a4a; }
+
+  /* ── WhatsApp pulse ── */
+  .whatsapp-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 999;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #25D366;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 6px 24px rgba(37,211,102,0.50);
+    animation: pulse 2.5s infinite;
+    cursor: pointer;
+    transition: transform 0.2s;
+  }
+  .whatsapp-float:hover { transform: scale(1.1); animation: none; }
+  .whatsapp-float svg { width: 30px; height: 30px; fill: white; }
+  @keyframes pulse {
+    0%,100% { box-shadow: 0 0 0 0 rgba(37,211,102,0.55); }
+    50% { box-shadow: 0 0 0 14px rgba(37,211,102,0); }
+  }
+
+  /* ══════════════════════════════════════
+     NAVBAR
+     ══════════════════════════════════════ */
+  .navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    background: rgba(250,246,241,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--beige);
+    transition: box-shadow 0.3s;
+  }
+  .navbar.scrolled { box-shadow: var(--shadow-sm); }
+  .navbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+  }
+  .logo {
+    font-family: var(--serif);
+    font-size: 1.6rem;
+    font-weight: 500;
+    color: var(--text);
+  }
+  .logo span { color: var(--rose); font-style: italic; }
+  .nav-links {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: var(--text-md);
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--rose); }
+  .nav-cta { display: flex; gap: 12px; align-items: center; }
+
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--text); border-radius: 2px; transition: all 0.3s; }
+
+  @media (max-width: 768px) {
+    .nav-links, .nav-cta .btn-outline { display: none; }
+    .hamburger { display: flex; }
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      top: 70px; left: 0; right: 0;
+      background: var(--white);
+      padding: 24px;
+      border-bottom: 1px solid var(--beige);
+      flex-direction: column;
+      gap: 20px;
+      z-index: 99;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-weight: 500;
+      font-size: 1.1rem;
+      color: var(--text-md);
+      padding: 8px 0;
+      border-bottom: 1px solid var(--beige);
+    }
+  }
+
+  /* ══════════════════════════════════════
+     HERO
+     ══════════════════════════════════════ */
+  .hero {
+    padding-top: 120px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 700px; height: 700px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--rose-lt) 0%, transparent 70%);
+    opacity: 0.6;
+    pointer-events: none;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -100px;
+    width: 500px; height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--sage-lt) 0%, transparent 70%);
+    opacity: 0.5;
+    pointer-events: none;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+
+  .hero-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+  .hero-eyebrow-line {
+    width: 40px; height: 1px;
+    background: var(--rose);
+  }
+  .hero-eyebrow-text {
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--rose);
+  }
+
+  .hero h1 {
+    margin-bottom: 24px;
+    color: var(--text);
+  }
+  .hero h1 em {
+    font-style: italic;
+    color: var(--rose);
+  }
+
+  .hero-subtitle {
+    font-size: 1.15rem;
+    color: var(--text-md);
+    margin-bottom: 40px;
+    max-width: 480px;
+  }
+
+  .hero-ctas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 48px;
+  }
+
+  .hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  .trust-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.88rem;
+    color: var(--text-lt);
+  }
+  .trust-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--sage);
+    flex-shrink: 0;
+  }
+
+  .hero-image {
+    position: relative;
+  }
+  .hero-image-frame {
+    border-radius: 40% 60% 60% 40% / 50% 50% 50% 50%;
+    overflow: hidden;
+    aspect-ratio: 4/5;
+    background: var(--beige);
+    position: relative;
+  }
+  .hero-image-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+  }
+  .hero-image-placeholder {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-lt);
+    font-family: var(--sans);
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 32px;
+  }
+  .hero-image-placeholder svg {
+    width: 64px; height: 64px;
+    stroke: var(--beige-dk);
+    fill: none;
+    stroke-width: 1.5;
+  }
+
+  .hero-badge {
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    background: var(--white);
+    border: 1px solid var(--beige);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    box-shadow: var(--shadow);
+    max-width: 240px;
+  }
+  .hero-badge-label { font-size: 0.75rem; color: var(--text-lt); margin-bottom: 4px; }
+  .hero-badge-text { font-family: var(--serif); font-size: 1.1rem; color: var(--text); font-style: italic; line-height: 1.3; }
+
+  .hero-flag-badge {
+    position: absolute;
+    top: 20px;
+    right: -16px;
+    background: var(--sage-lt);
+    border: 1px solid var(--sage);
+    border-radius: var(--radius-sm);
+    padding: 10px 16px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--sage-dk);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero { min-height: auto; padding-top: 110px; }
+    .hero-image { max-width: 360px; margin: 0 auto; }
+    .hero-badge { left: 0; bottom: -16px; }
+    .hero-flag-badge { right: 0; top: 12px; }
+  }
+
+  /* ══════════════════════════════════════
+     STRIP — Números
+     ══════════════════════════════════════ */
+  .strip {
+    background: var(--brown);
+    padding: 48px 0;
+  }
+  .strip-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 32px;
+    text-align: center;
+  }
+  .strip-item {}
+  .strip-number {
+    font-family: var(--serif);
+    font-size: 2.8rem;
+    font-weight: 300;
+    color: var(--rose-lt);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .strip-label {
+    font-size: 0.85rem;
+    color: rgba(250,246,241,0.65);
+    font-weight: 400;
+  }
+  .strip-divider {
+    width: 1px;
+    background: rgba(250,246,241,0.15);
+    align-self: stretch;
+  }
+  @media (max-width: 600px) { .strip-divider { display: none; } }
+
+  /* ══════════════════════════════════════
+     DOR — Seção de identificação
+     ══════════════════════════════════════ */
+  .pain { background: var(--white); }
+  .pain-intro {
+    text-align: center;
+    max-width: 640px;
+    margin: 0 auto 64px;
+  }
+  .pain-intro h2 { margin-bottom: 16px; }
+  .pain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 24px;
+  }
+  .pain-card {
+    background: var(--cream);
+    border: 1px solid var(--beige);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    position: relative;
+    transition: box-shadow 0.2s, transform 0.2s;
+  }
+  .pain-card:hover {
+    box-shadow: var(--shadow);
+    transform: translateY(-3px);
+  }
+  .pain-card-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    background: var(--rose-lt);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+  }
+  .pain-card h4 {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+  .pain-card p { font-size: 0.95rem; color: var(--text-md); }
+
+  .pain-cta-wrap { text-align: center; margin-top: 56px; }
+  .pain-cta-sub { font-size: 0.9rem; color: var(--text-lt); margin-top: 12px; }
+
+  /* ══════════════════════════════════════
+     SOBRE — Regina Célia
+     ══════════════════════════════════════ */
+  .about { background: var(--cream); }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 80px;
+    align-items: center;
+  }
+  .about-image-wrap { position: relative; }
+  .about-image-frame {
+    border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    background: var(--beige);
+  }
+  .about-image-frame img { width: 100%; height: 100%; object-fit: cover; object-position: center top; }
+  .about-image-placeholder {
+    width: 100%; height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    color: var(--text-lt);
+    font-size: 0.85rem;
+    text-align: center;
+    padding: 32px;
+  }
+  .about-image-placeholder svg {
+    width: 56px; height: 56px;
+    stroke: var(--beige-dk); fill: none; stroke-width: 1.5;
+  }
+  .about-cert-badge {
+    position: absolute;
+    bottom: -16px; right: -16px;
+    background: var(--white);
+    border: 1px solid var(--beige);
+    border-radius: var(--radius);
+    padding: 16px 20px;
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
+  .about-cert-badge .num {
+    font-family: var(--serif);
+    font-size: 2rem;
+    color: var(--rose);
+    line-height: 1;
+  }
+  .about-cert-badge .lbl {
+    font-size: 0.78rem;
+    color: var(--text-lt);
+    margin-top: 4px;
+  }
+
+  .about-content h2 { margin-bottom: 20px; }
+  .about-lead {
+    font-family: var(--serif);
+    font-size: 1.2rem;
+    font-style: italic;
+    color: var(--rose-dk);
+    line-height: 1.6;
+    margin-bottom: 24px;
+    padding-left: 20px;
+    border-left: 3px solid var(--rose-lt);
+  }
+  .about-text { margin-bottom: 20px; font-size: 1rem; color: var(--text-md); }
+
+  .creds-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 32px 0;
+  }
+  .cred-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.9rem;
+    color: var(--text-md);
+  }
+  .cred-dot {
+    width: 20px; height: 20px;
+    border-radius: 50%;
+    background: var(--sage-lt);
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .cred-dot::after {
+    content: '';
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--sage-dk);
+  }
+
+  .placeholder-note {
+    display: inline-block;
+    background: #FFF9E6;
+    border: 1px dashed #E6C94A;
+    border-radius: 8px;
+    padding: 4px 12px;
+    font-size: 0.8rem;
+    color: #8B7320;
+    font-style: italic;
+  }
+
+  @media (max-width: 900px) {
+    .about-grid { grid-template-columns: 1fr; gap: 48px; }
+    .about-image-wrap { max-width: 320px; margin: 0 auto; }
+    .creds-grid { grid-template-columns: 1fr; }
+  }
+
+  /* ══════════════════════════════════════
+     COMO FUNCIONA
+     ══════════════════════════════════════ */
+  .process { background: var(--beige); }
+  .process-intro { text-align: center; max-width: 600px; margin: 0 auto 64px; }
+  .process-intro h2 { margin-bottom: 16px; }
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0;
+    position: relative;
+  }
+  .steps::before {
+    content: '';
+    position: absolute;
+    top: 40px; left: 10%; right: 10%;
+    height: 1px;
+    background: var(--beige-dk);
+    z-index: 0;
+  }
+  .step {
+    text-align: center;
+    padding: 0 24px;
+    position: relative;
+    z-index: 1;
+  }
+  .step-num {
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    background: var(--white);
+    border: 2px solid var(--beige-dk);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 24px;
+    font-family: var(--serif);
+    font-size: 1.8rem;
+    color: var(--rose);
+    transition: all 0.3s;
+  }
+  .step:hover .step-num {
+    background: var(--rose);
+    color: var(--white);
+    border-color: var(--rose);
+    transform: scale(1.05);
+  }
+  .step h4 {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    margin-bottom: 10px;
+    color: var(--text);
+  }
+  .step p { font-size: 0.92rem; color: var(--text-md); }
+  @media (max-width: 700px) { .steps::before { display: none; } }
+
+  /* ══════════════════════════════════════
+     ONLINE PARA O MUNDO
+     ══════════════════════════════════════ */
+  .exterior {
+    background: linear-gradient(135deg, var(--brown) 0%, #4a3728 100%);
+    color: var(--white);
+    position: relative;
+    overflow: hidden;
+  }
+  .exterior::before {
+    content: '';
+    position: absolute;
+    top: -100px; right: -100px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: rgba(196,150,122,0.12);
+    pointer-events: none;
+  }
+  .exterior-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 80px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .exterior h2 { color: var(--rose-lt); margin-bottom: 20px; }
+  .exterior p { color: rgba(250,246,241,0.8); margin-bottom: 16px; }
+  .exterior-benefits {
+    list-style: none;
+    margin: 28px 0 36px;
+  }
+  .exterior-benefits li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(250,246,241,0.1);
+    font-size: 0.95rem;
+    color: rgba(250,246,241,0.85);
+  }
+  .check {
+    width: 22px; height: 22px; flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(138,158,138,0.35);
+    display: flex; align-items: center; justify-content: center;
+    margin-top: 2px;
+    font-size: 0.75rem;
+  }
+  .exterior-flags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 32px;
+  }
+  .flag-chip {
+    background: rgba(250,246,241,0.10);
+    border: 1px solid rgba(250,246,241,0.20);
+    border-radius: 999px;
+    padding: 6px 14px;
+    font-size: 0.82rem;
+    color: rgba(250,246,241,0.80);
+  }
+  .exterior-card {
+    background: rgba(250,246,241,0.08);
+    border: 1px solid rgba(250,246,241,0.15);
+    border-radius: var(--radius);
+    padding: 36px;
+    text-align: center;
+  }
+  .exterior-card .big { font-family: var(--serif); font-size: 3rem; color: var(--rose-lt); line-height: 1; }
+  .exterior-card .mid { font-size: 1rem; color: rgba(250,246,241,0.7); margin-top: 8px; }
+  .exterior-card-divider { width: 48px; height: 1px; background: rgba(250,246,241,0.2); margin: 24px auto; }
+  .exterior-card .tag {
+    display: inline-block;
+    background: rgba(138,158,138,0.3);
+    border-radius: 999px;
+    padding: 4px 14px;
+    font-size: 0.8rem;
+    color: var(--sage-lt);
+    margin: 4px;
+  }
+  @media (max-width: 900px) {
+    .exterior-grid { grid-template-columns: 1fr; gap: 48px; }
+  }
+
+  /* ══════════════════════════════════════
+     DEPOIMENTOS
+     ══════════════════════════════════════ */
+  .testimonials { background: var(--white); }
+  .testimonials-intro { text-align: center; max-width: 540px; margin: 0 auto 56px; }
+  .testimonials-intro h2 { margin-bottom: 14px; }
+  .testimonials-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+  }
+  .testimonial-card {
+    background: var(--cream);
+    border: 1px solid var(--beige);
+    border-radius: var(--radius);
+    padding: 32px;
+    position: relative;
+    transition: box-shadow 0.2s;
+  }
+  .testimonial-card:hover { box-shadow: var(--shadow); }
+  .testimonial-quote {
+    font-family: var(--serif);
+    font-size: 3rem;
+    line-height: 1;
+    color: var(--rose-lt);
+    margin-bottom: 12px;
+  }
+  .testimonial-text {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-style: italic;
+    line-height: 1.75;
+    color: var(--text-md);
+    margin-bottom: 20px;
+  }
+  .testimonial-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding-top: 16px;
+    border-top: 1px solid var(--beige);
+  }
+  .author-avatar {
+    width: 40px; height: 40px;
+    border-radius: 50%;
+    background: var(--rose-lt);
+    display: flex; align-items: center; justify-content: center;
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    color: var(--rose-dk);
+  }
+  .author-name { font-weight: 600; font-size: 0.9rem; color: var(--text); }
+  .author-loc { font-size: 0.8rem; color: var(--text-lt); }
+  .stars { color: var(--rose); font-size: 0.85rem; letter-spacing: 2px; }
+
+  /* ══════════════════════════════════════
+     OBJEÇÕES
+     ══════════════════════════════════════ */
+  .objections { background: var(--sage-lt); }
+  .objections-intro { text-align: center; max-width: 580px; margin: 0 auto 56px; }
+  .objections-intro h2 { margin-bottom: 14px; }
+  .obj-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+  }
+  .obj-card {
+    background: var(--white);
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid rgba(138,158,138,0.25);
+  }
+  .obj-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 20px 24px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .obj-header:hover { background: var(--cream); }
+  .obj-icon {
+    width: 36px; height: 36px; flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--rose-lt);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+  }
+  .obj-q {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: var(--text);
+    flex: 1;
+  }
+  .obj-toggle {
+    width: 24px; height: 24px;
+    border-radius: 50%;
+    background: var(--rose-lt);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    color: var(--rose-dk);
+    transition: transform 0.3s;
+  }
+  .obj-card.open .obj-toggle { transform: rotate(45deg); }
+  .obj-body {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease, padding 0.3s;
+  }
+  .obj-card.open .obj-body { max-height: 300px; }
+  .obj-inner {
+    padding: 0 24px 24px;
+    font-size: 0.95rem;
+    color: var(--text-md);
+    line-height: 1.75;
+    border-top: 1px solid var(--beige);
+    padding-top: 16px;
+  }
+
+  /* ══════════════════════════════════════
+     FAQ
+     ══════════════════════════════════════ */
+  .faq { background: var(--cream); }
+  .faq-intro { text-align: center; max-width: 540px; margin: 0 auto 56px; }
+  .faq-intro h2 { margin-bottom: 14px; }
+  .faq-list { max-width: 780px; margin: 0 auto; }
+  .faq-item {
+    border-bottom: 1px solid var(--beige);
+  }
+  .faq-q {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 0;
+    cursor: pointer;
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text);
+    gap: 16px;
+  }
+  .faq-arrow {
+    width: 28px; height: 28px; flex-shrink: 0;
+    border-radius: 50%;
+    background: var(--rose-lt);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1rem;
+    color: var(--rose-dk);
+    transition: transform 0.3s;
+  }
+  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+  .faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.4s ease;
+  }
+  .faq-item.open .faq-a { max-height: 400px; }
+  .faq-a-inner {
+    padding-bottom: 20px;
+    font-size: 0.97rem;
+    color: var(--text-md);
+    line-height: 1.8;
+  }
+
+  /* ══════════════════════════════════════
+     CTA FINAL
+     ══════════════════════════════════════ */
+  .cta-final {
+    background: var(--rose-lt);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .cta-final::before {
+    content: '';
+    position: absolute;
+    top: -80px; left: -80px;
+    width: 300px; height: 300px;
+    border-radius: 50%;
+    background: rgba(196,150,122,0.20);
+    pointer-events: none;
+  }
+  .cta-final::after {
+    content: '';
+    position: absolute;
+    bottom: -60px; right: -60px;
+    width: 250px; height: 250px;
+    border-radius: 50%;
+    background: rgba(138,158,138,0.20);
+    pointer-events: none;
+  }
+  .cta-final-inner { position: relative; z-index: 1; }
+  .cta-final h2 { margin-bottom: 16px; }
+  .cta-final .sub {
+    font-size: 1.1rem;
+    color: var(--brown-lt);
+    max-width: 520px;
+    margin: 0 auto 36px;
+  }
+  .cta-final-btns { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+  .cta-final .reassurance {
+    margin-top: 24px;
+    font-size: 0.85rem;
+    color: var(--text-lt);
+  }
+
+  /* ══════════════════════════════════════
+     FOOTER
+     ══════════════════════════════════════ */
+  .footer {
+    background: var(--brown);
+    color: rgba(250,246,241,0.7);
+    padding: 56px 0 32px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 48px;
+    margin-bottom: 48px;
+  }
+  .footer-brand .logo { color: var(--rose-lt); }
+  .footer-desc { font-size: 0.9rem; margin-top: 12px; color: rgba(250,246,241,0.55); line-height: 1.7; }
+  .footer h5 {
+    font-family: var(--sans);
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.10em;
+    text-transform: uppercase;
+    color: rgba(250,246,241,0.40);
+    margin-bottom: 16px;
+  }
+  .footer-links { list-style: none; }
+  .footer-links li { margin-bottom: 10px; }
+  .footer-links a { font-size: 0.9rem; color: rgba(250,246,241,0.65); transition: color 0.2s; }
+  .footer-links a:hover { color: var(--rose-lt); }
+  .footer-contact li {
+    display: flex; gap: 10px;
+    font-size: 0.88rem;
+    color: rgba(250,246,241,0.65);
+    margin-bottom: 10px;
+  }
+  .footer-bottom {
+    border-top: 1px solid rgba(250,246,241,0.10);
+    padding-top: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.82rem;
+    color: rgba(250,246,241,0.35);
+  }
+  @media (max-width: 768px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 32px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+  }
+
+  /* ── Animações de entrada ── */
+  .fade-in {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════
+     WHATSAPP FLOAT
+     ═══════════════════════════════════════ -->
+<a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20terapia%20de%20casal." class="whatsapp-float" aria-label="Falar com Regina pelo WhatsApp" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+  </svg>
+</a>
+
+<!-- ═══════════════════════════════════════
+     NAVBAR
+     ═══════════════════════════════════════ -->
+<nav class="navbar" id="navbar">
+  <div class="container">
+    <div class="navbar-inner">
+      <a href="#" class="logo">Regina <span>Célia</span></a>
+      <ul class="nav-links">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#exterior">Atendimento exterior</a></li>
+        <li><a href="#depoimentos">Depoimentos</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <div class="nav-cta">
+        <a href="#dores" class="btn btn-outline" style="padding:10px 22px; font-size:0.88rem;">Saiba mais</a>
+        <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Quero%20agendar%20uma%20conversa." class="btn btn-primary" style="padding:10px 22px; font-size:0.88rem;" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+      </div>
+      <div class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#sobre" onclick="toggleMenu()">Sobre Regina Célia</a>
+  <a href="#como-funciona" onclick="toggleMenu()">Como funciona</a>
+  <a href="#exterior" onclick="toggleMenu()">Atendimento exterior</a>
+  <a href="#depoimentos" onclick="toggleMenu()">Depoimentos</a>
+  <a href="#faq" onclick="toggleMenu()">Perguntas frequentes</a>
+  <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Quero%20agendar%20uma%20conversa." class="btn btn-primary" style="margin-top:8px; justify-content:center;" target="_blank" rel="noopener">Agendar pelo WhatsApp</a>
+</div>
+
+<!-- ═══════════════════════════════════════
+     HERO
+     ═══════════════════════════════════════ -->
+<section class="hero" id="inicio">
+  <div class="container">
+    <div class="hero-grid">
+      <div class="hero-content fade-in">
+        <div class="hero-eyebrow">
+          <div class="hero-eyebrow-line"></div>
+          <span class="hero-eyebrow-text">Terapia de Casal Online</span>
+        </div>
+
+        <h1>Seu relacionamento <em>merece</em> uma segunda chance</h1>
+
+        <p class="hero-subtitle">
+          Quando tudo parece distante, frio e sem saída — existe um caminho para reconectar. 
+          Atendo casais e indivíduos brasileiros, no Brasil e no exterior, com cuidado, profundidade e sem julgamentos.
+        </p>
+
+        <div class="hero-ctas">
+          <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Vim%20pelo%20site%20e%20gostaria%20de%20conversar%20sobre%20terapia%20de%20casal." class="btn btn-primary" target="_blank" rel="noopener">
+            💬 Agendar conversa pelo WhatsApp
+          </a>
+          <a href="#como-funciona" class="btn btn-outline">Como funciona</a>
+        </div>
+
+        <div class="hero-trust">
+          <div class="trust-item"><div class="trust-dot"></div> Atendimento 100% online</div>
+          <div class="trust-item"><div class="trust-dot"></div> Brasil e exterior</div>
+          <div class="trust-item"><div class="trust-dot"></div> Ambiente seguro e sigiloso</div>
+        </div>
+      </div>
+
+      <div class="hero-image fade-in" style="transition-delay:0.2s">
+        <div class="hero-image-frame">
+          <!-- SUBSTITUA PELA FOTO DE REGINA -->
+          <div class="hero-image-placeholder">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            <span class="placeholder-note">📸 Inserir foto de Regina Célia aqui</span>
+          </div>
+        </div>
+
+        <div class="hero-badge">
+          <div class="hero-badge-label">Especialista em</div>
+          <div class="hero-badge-text">"Relacionamentos, Sexualidade e Desenvolvimento Pessoal"</div>
+        </div>
+
+        <div class="hero-flag-badge">
+          🌍 Brasil · Itália · Exterior
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     STRIP — Números de autoridade
+     ═══════════════════════════════════════ -->
+<div class="strip">
+  <div class="container">
+    <div class="strip-grid">
+      <div class="strip-item">
+        <div class="strip-number">
+          <!-- PREENCHER COM ANOS REAIS -->
+          <span class="placeholder-note" style="font-size:1.2rem; background: rgba(255,255,255,0.1); border-color: rgba(255,200,100,0.5); color: rgba(255,220,150,0.9);">?+ anos</span>
+        </div>
+        <div class="strip-label">de experiência em terapia</div>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item">
+        <div class="strip-number">
+          <span class="placeholder-note" style="font-size:1.2rem; background: rgba(255,255,255,0.1); border-color: rgba(255,200,100,0.5); color: rgba(255,220,150,0.9);">?+</span>
+        </div>
+        <div class="strip-label">casais atendidos</div>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item">
+        <div class="strip-number">2</div>
+        <div class="strip-label">fusos horários atendidos</div>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item">
+        <div class="strip-number">100%</div>
+        <div class="strip-label">online — de qualquer lugar</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════
+     DORES — Identificação
+     ═══════════════════════════════════════ -->
+<section class="pain" id="dores">
+  <div class="container">
+    <div class="pain-intro fade-in">
+      <span class="section-label">Você se identifica?</span>
+      <h2>Reconheço o que você está sentindo</h2>
+      <p>Antes de buscar ajuda, muitos casais ficam presos em padrões dolorosos que parecem impossíveis de romper. Você não está sozinho.</p>
+    </div>
+
+    <div class="pain-grid">
+      <div class="pain-card fade-in">
+        <div class="pain-card-icon">💔</div>
+        <h4>Distância e frieza crescentes</h4>
+        <p>Vocês dormem no mesmo quarto, mas estão a quilômetros de distância. A intimidade foi embora e você nem sabe quando isso começou.</p>
+      </div>
+      <div class="pain-card fade-in" style="transition-delay:0.1s">
+        <div class="pain-card-icon">🔇</div>
+        <h4>Comunicação que virou guerra</h4>
+        <p>Toda conversa termina em briga, silêncio ou mágoa. Você já não sabe mais como falar sem machucar ou ser machucado.</p>
+      </div>
+      <div class="pain-card fade-in" style="transition-delay:0.2s">
+        <div class="pain-card-icon">🩹</div>
+        <h4>Traição e quebra de confiança</h4>
+        <p>Uma infidelidade destruiu o que vocês construíram. Você quer superar, mas não sabe se é possível — nem por onde começar.</p>
+      </div>
+      <div class="pain-card fade-in" style="transition-delay:0.1s">
+        <div class="pain-card-icon">🚪</div>
+        <h4>"Meu parceiro não quer ir à terapia"</h4>
+        <p>Você quer ajuda, mas ele ou ela resiste. Sabia que a terapia individual de relacionamento pode transformar o casal mesmo assim?</p>
+      </div>
+      <div class="pain-card fade-in" style="transition-delay:0.2s">
+        <div class="pain-card-icon">🔥</div>
+        <h4>Brigas constantes e ciúme</h4>
+        <p>As mesmas discussões se repetem em loop. Ciúme, controle, insegurança — um ciclo que desgasta e parece não ter fim.</p>
+      </div>
+      <div class="pain-card fade-in" style="transition-delay:0.3s">
+        <div class="pain-card-icon">❓</div>
+        <h4>Sentir que o amor acabou</h4>
+        <p>Você se pergunta se ainda ama, se vale a pena continuar — ou se já está segurando as pontas por hábito ou medo de recomeçar.</p>
+      </div>
+    </div>
+
+    <div class="pain-cta-wrap fade-in">
+      <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Preciso%20de%20ajuda%20com%20meu%20relacionamento." class="btn btn-primary" target="_blank" rel="noopener">
+        Quero conversar sobre isso
+      </a>
+      <p class="pain-cta-sub">Primeira conversa sem compromisso · Ambiente seguro e sigiloso</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     SOBRE — Regina Célia
+     ═══════════════════════════════════════ -->
+<section class="about" id="sobre">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image-wrap fade-in">
+        <div class="about-image-frame">
+          <!-- SUBSTITUA PELA FOTO DE REGINA -->
+          <div class="about-image-placeholder">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg>
+            <span class="placeholder-note">📸 Foto da Regina aqui</span>
+          </div>
+        </div>
+        <div class="about-cert-badge">
+          <div class="num placeholder-note" style="font-size:1rem;">CRP<br>XXXXX</div>
+          <div class="lbl">Registro profissional</div>
+        </div>
+      </div>
+
+      <div class="about-content fade-in" style="transition-delay:0.2s">
+        <span class="section-label">Quem é Regina Célia</span>
+        <h2>Uma terapeuta que já ouviu histórias como a sua</h2>
+
+        <p class="about-lead">
+          "Não estou aqui para julgar nenhum dos dois. Estou aqui para criar um espaço onde vocês possam, finalmente, se ouvir de verdade."
+        </p>
+
+        <p class="about-text">
+          Regina Célia é terapeuta especialista em relacionamentos, sexualidade e desenvolvimento pessoal. 
+          Com uma abordagem personalizada e profundamente empática, ela acompanha casais e indivíduos 
+          que buscam transformação — seja para reconstruir o relacionamento ou para encontrar 
+          clareza sobre o caminho a seguir.
+        </p>
+
+        <p class="about-text">
+          Atende brasileiros no Brasil e no exterior de forma completamente online, 
+          em horários que respeitam os fusos horários europeu e brasileiro.
+        </p>
+
+        <!-- PREENCHER COM DADOS REAIS DE FORMAÇÃO -->
+        <div style="margin: 16px 0;">
+          <span class="placeholder-note">⚠️ Preencher: formação, pós-graduação, especializações, CRP/registro</span>
+        </div>
+
+        <div class="creds-grid">
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Especialista em Terapia de Casal</span>
+          </div>
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Sexualidade e saúde sexual</span>
+          </div>
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Desenvolvimento pessoal</span>
+          </div>
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Aconselhamento familiar</span>
+          </div>
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Crise conjugal</span>
+          </div>
+          <div class="cred-item">
+            <div class="cred-dot"></div>
+            <span>Atendimento online seguro</span>
+          </div>
+        </div>
+
+        <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Quero%20agendar%20uma%20sess%C3%A3o." class="btn btn-primary" target="_blank" rel="noopener">Agendar com Regina</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     COMO FUNCIONA
+     ═══════════════════════════════════════ -->
+<section class="process" id="como-funciona">
+  <div class="container">
+    <div class="process-intro fade-in">
+      <span class="section-label">Passo a passo</span>
+      <h2>Como começar é mais simples do que parece</h2>
+      <p>Sem burocracia. Sem julgamento. Do primeiro contato à sua primeira sessão, estou aqui para tornar tudo mais fácil.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step fade-in">
+        <div class="step-num">1</div>
+        <h4>Fale comigo pelo WhatsApp</h4>
+        <p>Envie uma mensagem — sem compromisso. Conte um pouco sobre sua situação e tire suas dúvidas com liberdade.</p>
+      </div>
+      <div class="step fade-in" style="transition-delay:0.15s">
+        <div class="step-num">2</div>
+        <h4>Agendamos sua primeira sessão</h4>
+        <p>Escolhemos juntos um horário que funciona para você — respeitando seu fuso horário, seja no Brasil ou no exterior.</p>
+      </div>
+      <div class="step fade-in" style="transition-delay:0.3s">
+        <div class="step-num">3</div>
+        <h4>Sessão online, de onde você estiver</h4>
+        <p>Pelo computador ou celular, com total privacidade. Sem precisar sair de casa. Sem deslocamento.</p>
+      </div>
+      <div class="step fade-in" style="transition-delay:0.45s">
+        <div class="step-num">4</div>
+        <h4>Construímos o processo juntos</h4>
+        <p>Cada sessão avança no seu ritmo. Com ferramentas práticas e profundidade terapêutica para resultados reais.</p>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top: 56px;" class="fade-in">
+      <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Quero%20agendar%20minha%20primeira%20sess%C3%A3o." class="btn btn-primary" target="_blank" rel="noopener">
+        Quero começar agora
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     EXTERIOR — Brasileiros fora do Brasil
+     ═══════════════════════════════════════ -->
+<section class="exterior" id="exterior">
+  <div class="container">
+    <div class="exterior-grid">
+      <div class="fade-in">
+        <span class="section-label" style="color: var(--rose-lt);">Para brasileiros no exterior</span>
+        <h2>Distância do Brasil, não de quem você ama</h2>
+
+        <p>Viver fora do país traz uma camada extra de complexidade para os relacionamentos. A saudade, a adaptação cultural, o isolamento, a pressão financeira da imigração — tudo isso pode cobrar um preço alto do casal.</p>
+
+        <p>Como brasileira que conhece essa realidade, ofereço atendimento pensado para quem está longe do Brasil — com escuta acolhedora, sem barreiras de idioma e em horários compatíveis com a sua rotina europeia ou de qualquer outro fuso.</p>
+
+        <ul class="exterior-benefits">
+          <li><div class="check">✓</div> Sessões em português — sem precisar explicar a cultura brasileira</li>
+          <li><div class="check">✓</div> Horários para fusos europeu, americano e brasileiro</li>
+          <li><div class="check">✓</div> Atendimento por videochamada — Zoom, Google Meet ou WhatsApp</li>
+          <li><div class="check">✓</div> Pagamento facilitado — transferência internacional aceita</li>
+          <li><div class="check">✓</div> Sigilo total — confidencialidade garantida</li>
+        </ul>
+
+        <div class="exterior-flags">
+          <span class="flag-chip">🇮🇹 Itália</span>
+          <span class="flag-chip">🇵🇹 Portugal</span>
+          <span class="flag-chip">🇩🇪 Alemanha</span>
+          <span class="flag-chip">🇬🇧 Reino Unido</span>
+          <span class="flag-chip">🇺🇸 EUA</span>
+          <span class="flag-chip">🇨🇦 Canadá</span>
+          <span class="flag-chip">🌍 + outros países</span>
+        </div>
+
+        <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Moro%20fora%20do%20Brasil%20e%20gostaria%20de%20conhecer%20o%20atendimento." class="btn btn-sage" target="_blank" rel="noopener">
+          Moro fora do Brasil — quero conversar
+        </a>
+      </div>
+
+      <div class="fade-in" style="transition-delay:0.2s">
+        <div class="exterior-card">
+          <div class="big">🌐</div>
+          <div class="mid">Atendimento online para<br>brasileiros em qualquer país</div>
+          <div class="exterior-card-divider"></div>
+          <div style="margin-bottom:12px; font-size:0.85rem; color:rgba(250,246,241,0.5);">Plataformas disponíveis</div>
+          <div>
+            <span class="tag">📹 Zoom</span>
+            <span class="tag">📹 Google Meet</span>
+            <span class="tag">📱 WhatsApp</span>
+          </div>
+          <div class="exterior-card-divider"></div>
+          <div style="margin-bottom:12px; font-size:0.85rem; color:rgba(250,246,241,0.5);">Fusos horários</div>
+          <div>
+            <span class="tag">🇧🇷 BRT</span>
+            <span class="tag">🇪🇺 CET / CEST</span>
+            <span class="tag">🌎 EST / PST</span>
+          </div>
+          <div class="exterior-card-divider"></div>
+          <div style="font-size:0.9rem; color:rgba(250,246,241,0.65); line-height:1.6;">
+            "Não importa onde você esteja — o que importa é que você não precise passar por isso sozinho."
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     DEPOIMENTOS
+     ═══════════════════════════════════════ -->
+<section class="testimonials" id="depoimentos">
+  <div class="container">
+    <div class="testimonials-intro fade-in">
+      <span class="section-label">Depoimentos</span>
+      <h2>Palavras de quem já viveu essa transformação</h2>
+      <p>Histórias reais de quem escolheu dar uma chance ao relacionamento — e a si mesmo.</p>
+    </div>
+
+    <div class="testimonials-grid">
+      <!-- Depoimento 1 — baseado em Isabelle (vídeo no site original) -->
+      <div class="testimonial-card fade-in">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">A Regina criou um espaço onde eu finalmente consegui me ouvir e ouvir meu parceiro de verdade. Não é sobre ter razão — é sobre se reconectar. Mudou nossa relação completamente.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">Is</div>
+          <div>
+            <div class="author-name">Isabelle M.</div>
+            <div class="author-loc">Brasil</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Depoimento 2 — baseado em Karina (vídeo no site original) -->
+      <div class="testimonial-card fade-in" style="transition-delay:0.1s">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Eu achava que terapia de casal era para casais que já estavam no limite. Comecei com a Regina numa fase de distanciamento e hoje somos mais próximos do que nunca. Muito obrigada.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">Ka</div>
+          <div>
+            <div class="author-name">Karina S.</div>
+            <div class="author-loc">São Paulo · Brasil</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Depoimento 3 — placeholder para depoimento exterior -->
+      <div class="testimonial-card fade-in" style="transition-delay:0.2s">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Moramos na Itália e estávamos num momento muito crítico. Encontrar uma terapeuta brasileira, que entende nossa cultura, foi fundamental. A Regina nos ajudou a reconstruir o que parecia perdido.</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">Ma</div>
+          <div>
+            <div class="author-name">Marco & Ana L.</div>
+            <div class="author-loc">🇮🇹 Milão, Itália</div>
+            <div class="stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center; margin-top: 48px;" class="fade-in">
+      <p class="muted" style="margin-bottom:20px;">
+        <span class="placeholder-note">⚠️ Adicionar mais depoimentos reais (vídeos ou texto com autorização)</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     OBJEÇÕES
+     ═══════════════════════════════════════ -->
+<section class="objections" id="objecoes">
+  <div class="container">
+    <div class="objections-intro fade-in">
+      <span class="section-label">Entendo suas dúvidas</span>
+      <h2>O que passa pela cabeça de quem ainda hesita</h2>
+      <p>São dúvidas legítimas. Vou respondê-las com honestidade.</p>
+    </div>
+
+    <div class="obj-grid">
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">🤔</div>
+          <div class="obj-q">"Meu parceiro não quer ir à terapia."</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">É mais comum do que você imagina — e não significa o fim. A terapia individual de relacionamento é incrivelmente eficaz: quando uma pessoa do casal muda seus padrões de reação e comunicação, a dinâmica do relacionamento inteiro se transforma. Muitos parceiros resistentes acabam querendo participar depois de verem os resultados.</div>
+        </div>
+      </div>
+
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">😳</div>
+          <div class="obj-q">"Tenho medo de ser julgada(o)."</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">Meu trabalho não é escolher lados nem apontar culpados. A sessão é um espaço neutro e seguro onde ambos — ou você individualmente — podem falar sobre sentimentos que nunca foram ditos. Não há julgamento, há escuta. Isso é o que muda tudo.</div>
+        </div>
+      </div>
+
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">💸</div>
+          <div class="obj-q">"Não sei se tenho dinheiro para isso."</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">Pense no custo de não agir: advogado de divórcio, moradia separada, impacto emocional nos filhos, anos de dor evitável. A terapia é um dos investimentos com maior retorno que existem. Converse comigo — juntas(os) encontramos uma forma de viabilizar.</div>
+        </div>
+      </div>
+
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">🤷</div>
+          <div class="obj-q">"Será que ainda tem jeito?"</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">Só há uma forma de saber — e é dando a chance de descobrir. Vi casais voltarem de situações que pareciam absolutamente sem saída. A chave não é o quanto o relacionamento está danificado agora, mas a disposição de ambos (ou de um, para começar) de trabalhar nisso.</div>
+        </div>
+      </div>
+
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">🖥️</div>
+          <div class="obj-q">"Terapia online funciona de verdade?"</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">Sim — e para muitas pessoas funciona melhor. Você está no seu ambiente, confortável, sem deslocamento, sem atrasos. Estudos mostram que a terapia online tem os mesmos resultados que a presencial para a maioria dos casos. Além disso, permite que casais em países diferentes participem juntos.</div>
+        </div>
+      </div>
+
+      <div class="obj-card" onclick="toggleObj(this)">
+        <div class="obj-header">
+          <div class="obj-icon">🔒</div>
+          <div class="obj-q">"E a privacidade? Alguém vai saber?"</div>
+          <div class="obj-toggle">+</div>
+        </div>
+        <div class="obj-body">
+          <div class="obj-inner">Sigilo total é um princípio ético inegociável da terapia. Nada do que for dito nas sessões sai dali. Você pode falar com total liberdade sobre o que realmente acontece no seu relacionamento — sem filtros, sem medo de julgamento externo.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FAQ
+     ═══════════════════════════════════════ -->
+<section class="faq" id="faq">
+  <div class="container">
+    <div class="faq-intro fade-in">
+      <span class="section-label">Perguntas frequentes</span>
+      <h2>Tudo que você precisa saber antes de começar</h2>
+    </div>
+
+    <div class="faq-list">
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Quantas sessões são necessárias para ver resultados?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Cada processo é único. Muitos casais relatam mudanças perceptíveis já nas primeiras semanas. Em geral, um processo consistente de 3 a 6 meses traz transformações profundas e duradouras. O ritmo é definido juntos, de acordo com suas necessidades e objetivos.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Posso fazer sessões individualmente, sem meu parceiro?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Sim, absolutamente. A terapia individual com foco em relacionamento é muito eficaz — e muitas vezes é o ponto de partida. Trabalhar seus próprios padrões, crenças e formas de se comunicar transforma a dinâmica do casal mesmo quando apenas um participa.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Qual plataforma é usada para as sessões online?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">As sessões acontecem por videochamada — Zoom, Google Meet ou WhatsApp Video, conforme sua preferência. Você só precisa de um celular, computador ou tablet com câmera e internet. Não é necessário instalar nada especial.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          Como funciona o pagamento para quem mora fora do Brasil?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Aceito diferentes formas de pagamento para facilitar o acesso de quem está no exterior. Entre em contato pelo WhatsApp para combinarmos a melhor opção para você — transferência bancária, Pix (para quem ainda tem conta no Brasil) ou outros meios digitais.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          E se eu quiser cancelar ou remarcar uma sessão?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">A vida acontece — entendo isso. Peço apenas que o cancelamento ou remarcação seja feito com pelo menos 24 horas de antecedência, para que possamos reorganizar as agendas. Combinamos tudo com flexibilidade e respeito mútuo.</div>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q" onclick="toggleFaq(this)">
+          A terapia de casal funciona mesmo depois de uma traição?
+          <span class="faq-arrow">▾</span>
+        </div>
+        <div class="faq-a">
+          <div class="faq-a-inner">Sim — a infidelidade é uma das situações mais difíceis, mas também uma das mais trabalhadas em terapia. Com disposição de ambas as partes, é possível reconstruir a confiança, compreender o que levou à traição e decidir, conscientemente, o caminho a seguir — seja continuar juntos ou se separar de forma saudável.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     CTA FINAL
+     ═══════════════════════════════════════ -->
+<section class="cta-final">
+  <div class="container">
+    <div class="cta-final-inner fade-in">
+      <span class="section-label">O primeiro passo</span>
+      <h2>Seu relacionamento pode ser diferente</h2>
+      <p class="sub">
+        Não precisa estar no limite para buscar ajuda. Quanto antes vocês decidirem trabalhar nisso, mais fácil é o caminho. Estou aqui — sem julgamento, com cuidado.
+      </p>
+      <div class="cta-final-btns">
+        <a href="https://wa.me/393888762910?text=Ol%C3%A1%2C%20Regina%21%20Quero%20agendar%20uma%20sess%C3%A3o%20de%20terapia%20de%20casal." class="btn btn-primary" target="_blank" rel="noopener" style="font-size:1.05rem; padding:18px 40px;">
+          💬 Agendar pelo WhatsApp agora
+        </a>
+        <a href="mailto:reginalinon@gmail.com" class="btn btn-outline" style="font-size:1.05rem; padding:18px 40px;">
+          ✉️ Enviar e-mail
+        </a>
+      </div>
+      <p class="reassurance">Respondo em até 24h · Sem compromisso · 100% online</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════
+     FOOTER
+     ═══════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">Regina <span style="color:var(--rose-lt); font-style:italic;">Célia</span></div>
+        <p class="footer-desc">Terapeuta especialista em relacionamentos, sexualidade e desenvolvimento pessoal. Atendimento online para brasileiros no Brasil e no exterior.</p>
+      </div>
+      <div>
+        <h5>Navegação</h5>
+        <ul class="footer-links">
+          <li><a href="#sobre">Sobre Regina Célia</a></li>
+          <li><a href="#dores">Para quem é</a></li>
+          <li><a href="#como-funciona">Como funciona</a></li>
+          <li><a href="#exterior">Atendimento exterior</a></li>
+          <li><a href="#depoimentos">Depoimentos</a></li>
+          <li><a href="#faq">Perguntas frequentes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <ul class="footer-links footer-contact">
+          <li>📱 <a href="https://wa.me/393888762910" target="_blank">WhatsApp (Itália)</a></li>
+          <li>✉️ <a href="mailto:reginalinon@gmail.com">reginalinon@gmail.com</a></li>
+          <li>📸 <a href="https://www.instagram.com/reginacelia_terapeuta" target="_blank">@reginacelia_terapeuta</a></li>
+          <li>🌐 reginacelia.com.br</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Regina Célia — Terapeuta de Relacionamentos</span>
+      <span>Atendimento online · Brasil e exterior · Sigilo garantido</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════
+     SCRIPTS
+     ═══════════════════════════════════════ -->
+<script>
+  /* Navbar scroll */
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 20);
+  });
+
+  /* Mobile menu */
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+
+  /* Accordion objections */
+  function toggleObj(card) {
+    const wasOpen = card.classList.contains('open');
+    document.querySelectorAll('.obj-card').forEach(c => c.classList.remove('open'));
+    if (!wasOpen) card.classList.add('open');
+  }
+
+  /* FAQ accordion */
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  /* Intersection observer — fade in */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
